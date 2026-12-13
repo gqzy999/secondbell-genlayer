@@ -1,0 +1,14 @@
+{
+  "name": "secondbell",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "python3 -m unittest",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "genlayer-js": "2.0.0",
+    "viem": "2.58.13"
+  }
+}

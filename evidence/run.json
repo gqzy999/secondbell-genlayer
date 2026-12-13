@@ -1,0 +1,601 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceSha256": "050155f11ac6f4fdd51ced6d5b476847e3153ea1b6d5073f90054c10920d029c",
+  "owner": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+  "delegate": "0x481d90025f373257d043d30e12359918b451c62b",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x4296defeb54af28916230ca75bfbef8b850a094678cb95a2f5aef7d63d5c8b5d",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0x9f374dd1202752241c79886C785AB28E4B2CEdA3",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "open": {
+      "method": "start",
+      "args": [
+        1,
+        "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash"
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x15fef0ba945d0b6321821ddd077325c70caf06b81566940cc505befb1fb46170",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [],
+        "losses": {
+          "Blue": 0,
+          "Gold": 0,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Blue"
+        ],
+        "state": "OPENER"
+      },
+      "verified": true
+    },
+    "outsider": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        1,
+        "Blue conceded the opening bout to Red. The ruling is final."
+      ],
+      "sender": "0x481d90025f373257d043d30e12359918b451c62b",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x9e5b61de83483f97c77e0d875b2c5810200e9180fc72774fb51c09d79c6d0328",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "OFFICIAL_ONLY",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [],
+        "losses": {
+          "Blue": 0,
+          "Gold": 0,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Blue"
+        ],
+        "state": "OPENER"
+      },
+      "verified": true
+    },
+    "pending": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        1,
+        "Red and Blue are tied. No winner has been declared."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xbccd5e012d3a0683773c40e36da5a313282c4785612656bec57bd862b24e53bc",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "UNSETTLED",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [],
+        "losses": {
+          "Blue": 0,
+          "Gold": 0,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Blue"
+        ],
+        "state": "OPENER"
+      },
+      "verified": true
+    },
+    "opener": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        1,
+        "Blue conceded the opening bout to Red. The ruling is final."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xda4820273bdfdd1a072de90884d7736cc8ef8101814654d2e01452c569181575",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          }
+        ],
+        "losses": {
+          "Blue": 1,
+          "Gold": 0,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Gold"
+        ],
+        "state": "UPPER"
+      },
+      "verified": true
+    },
+    "late": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        1,
+        "Blue conceded the opening bout to Red. The ruling is final."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x212d4b2cdf360db63f3bc5e4b349f63716bc2f3b1c6d2f6e3f0f7b6d16161ac3",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "WRONG_BOUT",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          }
+        ],
+        "losses": {
+          "Blue": 1,
+          "Gold": 0,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Gold"
+        ],
+        "state": "UPPER"
+      },
+      "verified": true
+    },
+    "upper": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        2,
+        "Red defeated Gold in the upper final. Result confirmed."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x2f9ac4cbb9c37d2c61f5a6cf03f1cdee841ea846086d5e906db298dbfa911444",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "reddefeatedgoldintheupperfinalresultconfirmed",
+            "pair": [
+              "Red",
+              "Gold"
+            ],
+            "report": "Red defeated Gold in the upper final. Result confirmed.",
+            "winner": "Red"
+          }
+        ],
+        "losses": {
+          "Blue": 1,
+          "Gold": 1,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Blue",
+          "Gold"
+        ],
+        "state": "LOWER"
+      },
+      "verified": true
+    },
+    "lower": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        3,
+        "Blue beat Gold in the lower final. The result stands."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x57e7da4886eb98295774b72a08fdf883695b284364754888d51b653d780f2428",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "reddefeatedgoldintheupperfinalresultconfirmed",
+            "pair": [
+              "Red",
+              "Gold"
+            ],
+            "report": "Red defeated Gold in the upper final. Result confirmed.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "bluebeatgoldinthelowerfinaltheresultstands",
+            "pair": [
+              "Blue",
+              "Gold"
+            ],
+            "report": "Blue beat Gold in the lower final. The result stands.",
+            "winner": "Blue"
+          }
+        ],
+        "losses": {
+          "Blue": 1,
+          "Gold": 2,
+          "Red": 0
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Blue"
+        ],
+        "state": "FINAL"
+      },
+      "verified": true
+    },
+    "final": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        4,
+        "Blue won the first grand final against Red by unanimous decision."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0xc95f497c03766b23cdaa379d155274047c40aa875cdeb6edfe868d031901c6f8",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "reddefeatedgoldintheupperfinalresultconfirmed",
+            "pair": [
+              "Red",
+              "Gold"
+            ],
+            "report": "Red defeated Gold in the upper final. Result confirmed.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "bluebeatgoldinthelowerfinaltheresultstands",
+            "pair": [
+              "Blue",
+              "Gold"
+            ],
+            "report": "Blue beat Gold in the lower final. The result stands.",
+            "winner": "Blue"
+          },
+          {
+            "fingerprint": "bluewonthefirstgrandfinalagainstredbyunanimousdecision",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue won the first grand final against Red by unanimous decision.",
+            "winner": "Blue"
+          }
+        ],
+        "losses": {
+          "Blue": 1,
+          "Gold": 2,
+          "Red": 1
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Blue"
+        ],
+        "state": "RESET"
+      },
+      "verified": true
+    },
+    "replay": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        5,
+        "Blue conceded the opening bout to Red. The ruling is final."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x21b3806acf0b155aca0583a55786a0281f5474f64c2596ca339110ac40ecd2c6",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "REPLAY",
+      "readback": {
+        "champion": "",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "reddefeatedgoldintheupperfinalresultconfirmed",
+            "pair": [
+              "Red",
+              "Gold"
+            ],
+            "report": "Red defeated Gold in the upper final. Result confirmed.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "bluebeatgoldinthelowerfinaltheresultstands",
+            "pair": [
+              "Blue",
+              "Gold"
+            ],
+            "report": "Blue beat Gold in the lower final. The result stands.",
+            "winner": "Blue"
+          },
+          {
+            "fingerprint": "bluewonthefirstgrandfinalagainstredbyunanimousdecision",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue won the first grand final against Red by unanimous decision.",
+            "winner": "Blue"
+          }
+        ],
+        "losses": {
+          "Blue": 1,
+          "Gold": 2,
+          "Red": 1
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [
+          "Red",
+          "Blue"
+        ],
+        "state": "RESET"
+      },
+      "verified": true
+    },
+    "decider": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        5,
+        "In the deciding rematch Red defeated Blue. Final decision."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x9d2641631246447929e790e5fe5d9ce64e1b36249dc3d77ddeff8f34dee8ada0",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "champion": "Red",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "reddefeatedgoldintheupperfinalresultconfirmed",
+            "pair": [
+              "Red",
+              "Gold"
+            ],
+            "report": "Red defeated Gold in the upper final. Result confirmed.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "bluebeatgoldinthelowerfinaltheresultstands",
+            "pair": [
+              "Blue",
+              "Gold"
+            ],
+            "report": "Blue beat Gold in the lower final. The result stands.",
+            "winner": "Blue"
+          },
+          {
+            "fingerprint": "bluewonthefirstgrandfinalagainstredbyunanimousdecision",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue won the first grand final against Red by unanimous decision.",
+            "winner": "Blue"
+          },
+          {
+            "fingerprint": "inthedecidingrematchreddefeatedbluefinaldecision",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "In the deciding rematch Red defeated Blue. Final decision.",
+            "winner": "Red"
+          }
+        ],
+        "losses": {
+          "Blue": 2,
+          "Gold": 2,
+          "Red": 1
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [],
+        "state": "CROWNED"
+      },
+      "verified": true
+    },
+    "closed": {
+      "method": "report",
+      "args": [
+        "0x40bfe0e60edba85748019b91a31b20b171442a59/1",
+        6,
+        "Blue conceded the opening bout to Red. The ruling is final."
+      ],
+      "sender": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x7136ec730c4b9f66a897c0b2a5d880691ea151cfa0f3b4f13e6ed322f680f2ba",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "CLOSED",
+      "readback": {
+        "champion": "Red",
+        "event": "Winter Cup | Red: Cedar, Blue: Pine, Gold: Ash",
+        "history": [
+          {
+            "fingerprint": "blueconcededtheopeningbouttoredtherulingisfinal",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue conceded the opening bout to Red. The ruling is final.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "reddefeatedgoldintheupperfinalresultconfirmed",
+            "pair": [
+              "Red",
+              "Gold"
+            ],
+            "report": "Red defeated Gold in the upper final. Result confirmed.",
+            "winner": "Red"
+          },
+          {
+            "fingerprint": "bluebeatgoldinthelowerfinaltheresultstands",
+            "pair": [
+              "Blue",
+              "Gold"
+            ],
+            "report": "Blue beat Gold in the lower final. The result stands.",
+            "winner": "Blue"
+          },
+          {
+            "fingerprint": "bluewonthefirstgrandfinalagainstredbyunanimousdecision",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "Blue won the first grand final against Red by unanimous decision.",
+            "winner": "Blue"
+          },
+          {
+            "fingerprint": "inthedecidingrematchreddefeatedbluefinaldecision",
+            "pair": [
+              "Red",
+              "Blue"
+            ],
+            "report": "In the deciding rematch Red defeated Blue. Final decision.",
+            "winner": "Red"
+          }
+        ],
+        "losses": {
+          "Blue": 2,
+          "Gold": 2,
+          "Red": 1
+        },
+        "official": "0x40bfe0e60edba85748019b91a31b20b171442a59",
+        "pair": [],
+        "state": "CROWNED"
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0x40bfe0e60edba85748019b91a31b20b171442a59": "0xb8794d72adebc79aa4fa97d2d35bc838b0aa9bd960bac875b3de18a3f02ba1cb",
+    "0x481d90025f373257d043d30e12359918b451c62b": "0x0cba2eaa7f5542503ec8d180503a50f683e0b0907c759d5c2fbe91734aec1129"
+  },
+  "address": "0x9f374dd1202752241c79886C785AB28E4B2CEdA3"
+}
